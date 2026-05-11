@@ -17,7 +17,7 @@ A Claude Code skill that extracts nested Playwright report archives and generate
 
 ```bash
 # In your project directory
-git clone https://github.com/<your-org>/playwright-visual-report .claude/skills/playwright-visual-report
+git clone git@github.com:capykyo/playwright-visual-report.git .claude/skills/playwright-visual-report
 ```
 
 ### Invoke
